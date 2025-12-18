@@ -1,0 +1,11 @@
+[
+  {
+    "question": "What is the first step to take for an accident?",
+    "answer": "Classify event."
+  },
+  {
+    "question": "When must incident reports be filed?",
+    "answer": "Incident reports must be filed within 24 hours."
+  }
+]
+

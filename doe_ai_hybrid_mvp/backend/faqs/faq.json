@@ -1,0 +1,14 @@
+[
+  {
+    "question": "How often is safety training required?",
+    "answer": "Safety training is required annually."
+  },
+  {
+    "question": "When must incident reports be filed?",
+    "answer": "Incident reports must be filed within 24 hours."
+  },
+  {
+    "question": "Is human review required for AI?",
+    "answer": "Yes, human-in-the-loop review is required for mission-critical AI systems."
+  }
+]
